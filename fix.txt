@@ -1,1 +1,3 @@
 this file is in bug-fix branch 
+
+new bug fixed
