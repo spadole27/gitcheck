@@ -2,3 +2,4 @@ this file is in bug-fix branch
 
 new bug fixed
  adding new fix here 
+ new fixed are here 
